@@ -1,0 +1,110 @@
+{
+  "product": "Cẩm nang Referral & Affiliate Platform",
+  "scope": "feature:referral-affiliate-platform",
+  "audience": "BA/PO nội bộ chuẩn bị xác nhận yêu cầu với stakeholder",
+  "updated": "2026-08-23",
+  "sections": [
+    {
+      "slug": "bat-nhip-referral-affiliate",
+      "title": "Bắt nhịp Referral/Affiliate trong 10 phút",
+      "group": "Tổng quan",
+      "file": "bat-nhip-referral-affiliate.md"
+    },
+    {
+      "slug": "theo-doi-referral-td",
+      "title": "Theo dõi một referral TD từ đầu đến cuối",
+      "group": "Bắt đầu nhanh",
+      "file": "theo-doi-referral-td.md"
+    },
+    {
+      "slug": "nhan-dien-he-thong-va-owner",
+      "title": "Nhận diện các hệ thống và bên sở hữu từng chặng",
+      "group": "Tổng quan",
+      "file": "nhan-dien-he-thong-va-owner.md"
+    },
+    {
+      "slug": "theo-doi-xuong-song-c2c-as-is",
+      "title": "Theo dõi xương sống C2C AS-IS và điểm tách theo sản phẩm",
+      "group": "Quy trình hiện tại",
+      "file": "theo-doi-xuong-song-c2c-as-is.md"
+    },
+    {
+      "slug": "theo-doi-affiliate-b2c",
+      "title": "Theo dõi Affiliate B2C từ batch code đến payout thương mại",
+      "group": "Quy trình hiện tại",
+      "file": "theo-doi-affiliate-b2c.md"
+    },
+    {
+      "slug": "theo-doi-referral-credit-card",
+      "title": "Theo dõi referral Credit Card qua DOP",
+      "group": "Quy trình hiện tại",
+      "file": "theo-doi-referral-credit-card.md"
+    },
+    {
+      "slug": "theo-doi-referral-casa",
+      "title": "Theo dõi referral CASA trong onboarding",
+      "group": "Quy trình hiện tại",
+      "file": "theo-doi-referral-casa.md"
+    },
+    {
+      "slug": "theo-doi-referral-consumer-loan",
+      "title": "Theo dõi referral Consumer Loan đến giải ngân",
+      "group": "Quy trình hiện tại",
+      "file": "theo-doi-referral-consumer-loan.md"
+    },
+    {
+      "slug": "lan-theo-doi-soat-va-chi-thuong",
+      "title": "Lần theo quy trình đối soát và chi thưởng hiện tại",
+      "group": "Quy trình hiện tại",
+      "file": "lan-theo-doi-soat-va-chi-thuong.md"
+    },
+    {
+      "slug": "doc-nam-de-xuat-brd-cash-loan",
+      "title": "Đọc năm đề xuất trong BRD Cash Loan",
+      "group": "Nhu cầu BRD",
+      "file": "doc-nam-de-xuat-brd-cash-loan.md"
+    },
+    {
+      "slug": "phan-biet-cac-moc-trang-thai",
+      "title": "Phân biệt các mốc từ ghi nhận đến trả thưởng",
+      "group": "Khái niệm",
+      "file": "phan-biet-cac-moc-trang-thai.md"
+    },
+    {
+      "slug": "so-sanh-quy-tac-san-pham",
+      "title": "So sánh quy tắc CASA, CC, TD và CL",
+      "group": "Tra cứu",
+      "file": "so-sanh-quy-tac-san-pham.md"
+    },
+    {
+      "slug": "hieu-referral-platform-2026",
+      "title": "Hiểu Referral Platform 2026 được đề xuất",
+      "group": "Đề xuất TO-BE",
+      "file": "hieu-referral-platform-2026.md"
+    },
+    {
+      "slug": "dat-as-is-brd-vision-canh-nhau",
+      "title": "Đặt AS-IS, BRD Cash Loan và platform vision cạnh nhau",
+      "group": "Đối chiếu",
+      "file": "dat-as-is-brd-vision-canh-nhau.md"
+    },
+    {
+      "slug": "khoanh-vung-tinh-huong-bat-thuong",
+      "title": "Nhận diện và khoanh vùng tình huống bất thường",
+      "group": "Xử lý sự cố",
+      "file": "khoanh-vung-tinh-huong-bat-thuong.md"
+    },
+    {
+      "slug": "chuan-bi-cau-hoi-stakeholder",
+      "title": "Chuẩn bị câu hỏi xác nhận stakeholder",
+      "group": "Chuẩn bị meeting",
+      "file": "chuan-bi-cau-hoi-stakeholder.md"
+    },
+    {
+      "slug": "faq-thuat-ngu-va-nguon",
+      "title": "Tra cứu FAQ, thuật ngữ và nguồn",
+      "group": "Tra cứu",
+      "file": "faq-thuat-ngu-va-nguon.md"
+    }
+  ]
+}

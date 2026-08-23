@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Cẩm nang nội bộ về hệ thống Referral & Affiliate Platform"
+    />
+    <title>Cẩm nang Referral & Affiliate Platform</title>
+    <link rel="stylesheet" href="./styles.css" />
+    <script defer src="./content-data.js"></script>
+    <script defer src="./app.js"></script>
+  </head>
+  <body>
+    <div class="reading-progress" aria-hidden="true"><span id="progressBar"></span></div>
+
+    <header class="mobile-header">
+      <button id="menuButton" class="icon-button" type="button" aria-label="Mở mục lục">
+        ☰
+      </button>
+      <span class="mobile-title">Referral & Affiliate</span>
+    </header>
+
+    <div id="backdrop" class="backdrop" hidden></div>
+
+    <div class="app-shell">
+      <aside id="sidebar" class="sidebar" aria-label="Mục lục">
+        <div class="brand-block">
+          <div class="brand-mark">R</div>
+          <div>
+            <p class="eyebrow">CAKE · INTERNAL GUIDE</p>
+            <h1 id="brandTitle">Referral & Affiliate</h1>
+          </div>
+        </div>
+
+        <div class="guide-meta">
+          <span id="pageCount">17 trang</span>
+          <span aria-hidden="true">•</span>
+          <span id="updatedAt">Cập nhật 2026-08-23</span>
+        </div>
+
+        <label class="search-box" for="searchInput">
+          <span aria-hidden="true">⌕</span>
+          <input id="searchInput" type="search" placeholder="Tìm workflow, rule, trạng thái…" />
+          <kbd>/</kbd>
+        </label>
+
+        <nav id="navigation" class="navigation"></nav>
+
+        <div class="legend">
+          <p><span class="dot fact"></span><strong>Fact</strong> có nguồn</p>
+          <p><span class="dot inference"></span><strong>Phân tích</strong> tổng hợp</p>
+          <p><span class="dot open"></span><strong>Đề xuất / cần chốt</strong></p>
+        </div>
+      </aside>
+
+      <main class="main-content">
+        <div class="content-toolbar">
+          <div>
+            <p id="breadcrumb" class="breadcrumb">Tổng quan</p>
+            <p id="readingLabel" class="reading-label"></p>
+          </div>
+          <div class="toolbar-actions">
+            <button id="copyLinkButton" class="secondary-button" type="button">Sao chép link</button>
+            <button id="printButton" class="secondary-button" type="button">In trang</button>
+          </div>
+        </div>
+
+        <article id="document" class="document" aria-live="polite"></article>
+
+        <nav class="page-navigation" aria-label="Điều hướng giữa các trang">
+          <button id="previousButton" type="button" class="page-nav-button previous"></button>
+          <button id="nextButton" type="button" class="page-nav-button next"></button>
+        </nav>
+
+        <footer class="footer">
+          Learning artifact nội bộ · Không thay thế PRD/SDD/SOP hoặc T&C chính thức
+        </footer>
+      </main>
+    </div>
+
+    <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  </body>
+</html>
